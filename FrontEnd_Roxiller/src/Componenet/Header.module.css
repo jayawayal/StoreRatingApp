@@ -1,0 +1,49 @@
+.headerNavbar {
+  background: #2c3e50; /* Matches sidebar */
+  padding: 0.8rem 1.5rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.headerContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.headerBrand {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: #ecf0f1;
+  text-decoration: none;
+}
+
+.headerLogo {
+  width: 45px;
+  height: 45px;
+  object-fit: cover;
+}
+
+.headerTitle {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #ecf0f1;
+}
+
+.headerRole {
+  font-size: 1rem;
+  color: #bdc3c7;
+  margin-left: 1rem;
+}
+
+.headerLogout {
+  color: #ecf0f1 !important;
+  border-color: #ecf0f1 !important;
+  transition: all 0.3s ease;
+}
+
+.headerLogout:hover {
+  background: #3498db !important;
+  color: #fff !important;
+  border-color: #3498db !important;
+}

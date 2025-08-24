@@ -1,0 +1,156 @@
+.ownerDashboard {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #f4f6f9;
+  font-family: 'Roboto', Arial, sans-serif;
+}
+
+.heading {
+  font-size: 2rem;
+  color: #2c3e50;
+  margin-bottom: 2rem;
+  font-weight: 600;
+}
+
+.ownerInfo {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.ownerInfo p {
+  margin: 0.4rem 0;
+  font-size: 1rem;
+  color: #444;
+}
+
+.ownerInfo strong {
+  color: #2c3e50;
+}
+
+.storeCards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.storeCard {
+  flex: 1 1 300px;
+  background: #fff;
+  border-radius: 10px;
+  padding: 1.5rem;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease-in-out;
+}
+
+.storeCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+.storeCard h3 {
+  font-size: 1.25rem;
+  color: #222;
+  margin-bottom: 0.5rem;
+}
+
+.storeCard p {
+  margin: 0.4rem 0;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.rating {
+  font-weight: bold;
+  color: #f39c12;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.ratingsTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #ddd;
+}
+
+.ratingsTable thead {
+  background: #3498db;
+  color: #fff;
+}
+
+.ratingsTable th,
+.ratingsTable td {
+  padding: 1rem;
+  text-align: left;
+  font-size: 0.95rem;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.ratingsTable tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.ratingsTable tbody tr:hover {
+  background: #f8fbff;
+}
+
+.noRatings {
+  text-align: center;
+  color: #888;
+  font-style: italic;
+  padding: 1.5rem;
+}
+
+.error {
+  background: #fdecea;
+  color: #d63031;
+  border: 1px solid #f5b7b1;
+  padding: 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.loading {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #3498db;
+}
+
+@media (max-width: 768px) {
+  .storeCards {
+    flex-direction: column;
+  }
+
+  .ratingsTable th,
+  .ratingsTable td {
+    font-size: 0.85rem;
+    padding: 0.75rem;
+  }
+}
+.editBtn {
+  margin-top: 10px;
+  background: #3498db;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.editBtn:hover {
+  background: #2980b9;
+}
+
